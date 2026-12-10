@@ -419,6 +419,20 @@
         }
         .btn-add-card:hover { background: rgba(29, 191, 115, 0.05); }
 
+        .btn-retry {
+            padding: 10px 16px;
+            background: transparent;
+            color: var(--text-gray);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .btn-retry:hover {
+            color: white;
+            border-color: var(--text-gray);
+        }
+
         /* --- STYLES CHARGEMENT ET SUCCÈS --- */
         .loading-state, .success-state {
             display: none; text-align: center; padding: 40px 0;
@@ -567,9 +581,9 @@
                     <div class="transaction-item" style="padding-bottom: 25px;">
                         <div class="trans-info">
                             <h4 style="color: var(--alert-red); font-size: 1.05rem;">Hébergement Trimestriel - CyberGuard 360</h4>
-                            <p style="color: white; margin-top: 5px;">Termine le : <strong>18/10/2026 à 14h00</strong></p>
+                            <p style="color: white; margin-top: 5px;">Échéance : <strong>10/12/2026 à 18h00</strong></p>
                             <p style="margin-top: 8px; font-weight: 500; font-size: 0.9rem;">
-                                Coupure du service dans : <span id="countdown-finance" style="color: var(--alert-red); font-weight: 700;">Calcul...</span>
+                                Compte à rebours : <span id="countdown-finance" style="color: var(--alert-red); font-weight: 700;">Calcul...</span>
                             </p>
                         </div>
                         <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
@@ -743,6 +757,42 @@
 
     <!-- Script JavaScript -->
     <script>
+        // --- COMPTE À REBOURS FACTURE : 10/12/2026 À 18H00 ---
+        const invoiceDeadline = new Date("2026-12-10T18:00:00").getTime();
+        let countdownInterval = null;
+
+        function formatTwoDigits(num) {
+            return String(num).padStart(2, "0");
+        }
+
+        function updateCountdown() {
+            const now = Date.now();
+            const diff = invoiceDeadline - now;
+
+            const bannerEl = document.getElementById("countdown-banner");
+            const financeEl = document.getElementById("countdown-finance");
+
+            if (diff <= 0) {
+                if (bannerEl) bannerEl.textContent = "00j 00h 00m 00s (Expiré)";
+                if (financeEl) financeEl.textContent = "00j 00h 00m 00s (Expiré)";
+                if (countdownInterval) clearInterval(countdownInterval);
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const minutes = Math.floor((diff / (1000 * 60)) % 60);
+            const seconds = Math.floor((diff / 1000) % 60);
+
+            const formatted = `${days}j ${formatTwoDigits(hours)}h ${formatTwoDigits(minutes)}m ${formatTwoDigits(seconds)}s`;
+
+            if (bannerEl) bannerEl.textContent = formatted;
+            if (financeEl) financeEl.textContent = formatted;
+        }
+
+        updateCountdown();
+        countdownInterval = setInterval(updateCountdown, 1000);
+
         // --- GESTION DES ONGLETS ---
         const tabLinks = document.querySelectorAll(".tab-link");
         const tabContents = document.querySelectorAll(".tab-content");
@@ -846,7 +896,7 @@
             }
         });
 
-        // Processus de paiement réussi avec simulation d'attente (augmenté à 4.5 secondes)
+        // Processus de paiement réussi avec simulation d'attente (4.5 secondes)
         btnProcessPayment.onclick = () => {
             step1.style.display = "none";
             stepLoading.style.display = "block";
@@ -854,6 +904,8 @@
             setTimeout(() => {
                 stepLoading.style.display = "none";
                 stepSuccess.style.display = "block";
+
+                if (countdownInterval) clearInterval(countdownInterval);
                 
                 // 1. Supprimer la notification d'alerte urgente en haut
                 const banner = document.getElementById("alertBanner");
@@ -868,7 +920,7 @@
                             <div class="transaction-item" style="padding-bottom: 25px;">
                                 <div class="trans-info">
                                     <h4 style="color: white; font-size: 1.05rem;">Hébergement Trimestriel - CyberGuard 360</h4>
-                                    <p style="color: var(--text-gray); margin-top: 5px;">Réglé avec succès le 22/10/2026</p>
+                                    <p style="color: var(--text-gray); margin-top: 5px;">Réglé avec succès le 10/12/2026</p>
                                 </div>
                                 <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
                                     <div class="trans-amount" style="color: var(--fiverr-green); font-size: 1.3rem;">349,00 €</div>
@@ -913,7 +965,7 @@
                     hostingList.appendChild(newHosting);
                 }
 
-            }, 4500); // Délai de 4.5 secondes pour l'écran "Transaction en cours..."
+            }, 4500);
         };
 
         // Fermer la modale de succès
