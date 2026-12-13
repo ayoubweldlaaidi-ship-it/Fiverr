@@ -33,39 +33,6 @@
             color: var(--text-white);
         }
 
-        /* --- NOTIFICATION BANNER --- */
-        .alert-banner {
-            background-color: var(--alert-red);
-            color: white;
-            text-align: center;
-            padding: 12px 20px;
-            font-weight: 500;
-            font-size: 0.95rem;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 12px;
-            animation: pulseAlert 2s infinite ease-in-out;
-            position: relative;
-            z-index: 101;
-            box-shadow: 0 4px 12px rgba(239, 68, 68, 0.4);
-        }
-
-        @keyframes pulseAlert {
-            0% { background-color: var(--alert-red); }
-            50% { background-color: #dc2626; transform: scale(1.002); }
-            100% { background-color: var(--alert-red); }
-        }
-
-        .countdown-timer {
-            font-family: 'Plus Jakarta Sans', monospace;
-            font-weight: 700;
-            background: rgba(0,0,0,0.25);
-            padding: 3px 8px;
-            border-radius: 4px;
-            letter-spacing: 0.5px;
-        }
-
         /* --- BARRE DE NAVIGATION --- */
         .navbar {
             display: flex;
@@ -300,12 +267,12 @@
         }
         .transaction-list { background: var(--bg-card); border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); margin-bottom: 25px; }
         .transaction-item {
-            display: flex; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid var(--border-color);
+            display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 1px solid var(--border-color);
         }
         .transaction-item:last-child { border-bottom: none; }
         .trans-info h4 { font-size: 0.95rem; margin-bottom: 4px; }
         .trans-info p { font-size: 0.8rem; color: var(--text-gray); }
-        .trans-amount { font-weight: bold; color: var(--fiverr-green); }
+        .trans-amount { font-weight: bold; color: var(--fiverr-green); white-space: nowrap; margin-left: 12px; }
 
         /* Style pour facture impayée */
         .unpaid-invoice { 
@@ -455,14 +422,6 @@
 </head>
 <body>
 
-    <!-- Bannière de notification d'alerte -->
-    <div class="alert-banner" id="alertBanner">
-        <i class="fas fa-exclamation-triangle"></i>
-        <span>
-            <strong>URGENT :</strong> Facture impayée pour l'hébergement CyberGuard 360 (349 €). Fin de service dans <span id="countdown-banner" class="countdown-timer">Calcul...</span>
-        </span>
-    </div>
-
     <!-- Barre de navigation -->
     <header class="navbar">
         <i class="fas fa-bars menu-icon"></i>
@@ -580,14 +539,11 @@
                 <div class="transaction-list unpaid-invoice" id="openPaymentModalBtn">
                     <div class="transaction-item" style="padding-bottom: 25px;">
                         <div class="trans-info">
-                            <h4 style="color: var(--alert-red); font-size: 1.05rem;">Hébergement Trimestriel - CyberGuard 360</h4>
-                            <p style="color: white; margin-top: 5px;">Échéance : <strong>10/12/2026 à 18h00</strong></p>
-                            <p style="margin-top: 8px; font-weight: 500; font-size: 0.9rem;">
-                                Compte à rebours : <span id="countdown-finance" style="color: var(--alert-red); font-weight: 700;">Calcul...</span>
-                            </p>
+                            <h4 style="color: var(--alert-red); font-size: 1.05rem;">Template 2 apps</h4>
+                            <p style="color: white; margin-top: 5px;">Échéance : <strong>14/12/2026 à 18h00</strong></p>
                         </div>
                         <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
-                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">349,00 €</div>
+                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">559,00 €</div>
                             <span class="badge-unpaid">Impayée</span>
                         </div>
                     </div>
@@ -596,17 +552,48 @@
 
             <h2 class="section-title">Historique des transactions</h2>
             <div class="transaction-list" id="transactionHistoryList">
+                <!-- Paiement demandé : Carte de Saber le 10/12/2026 de 359,00 € -->
+                <div class="transaction-item">
+                    <div class="trans-info">
+                        <h4>Paiement Carte - Saber Aballagh</h4>
+                        <p>Payé par Carte Saber Aballagh (**3490) · 10/12/2026</p>
+                    </div>
+                    <div class="trans-amount" style="color: var(--alert-red);">- 359,00 €</div>
+                </div>
+
+                <!-- Transactions précédentes -->
+                <div class="transaction-item">
+                    <div class="trans-info">
+                        <h4>Commande Terminée #FO-84920 - Tactics Pro Arena</h4>
+                        <p>Revenu client validé · 02/12/2026</p>
+                    </div>
+                    <div class="trans-amount">+ 850,00 €</div>
+                </div>
+                <div class="transaction-item">
+                    <div class="trans-info">
+                        <h4>Retrait vers Carte Saber Aballagh (**0298)</h4>
+                        <p>Traité le 24/11/2026</p>
+                    </div>
+                    <div class="trans-amount" style="color: white;">- 640,00 €</div>
+                </div>
+                <div class="transaction-item">
+                    <div class="trans-info">
+                        <h4>Commande Terminée #FO-83104 - CyberGuard 360</h4>
+                        <p>Revenu client validé · 12/11/2026</p>
+                    </div>
+                    <div class="trans-amount">+ 1 420,00 €</div>
+                </div>
                 <div class="transaction-item">
                     <div class="trans-info">
                         <h4>Paiement Hébergement - TradeLink Connect</h4>
-                        <p>Payé par Carte Saber Aballagh (**3490)</p>
+                        <p>Payé par Carte Saber Aballagh (**3490) · 10/10/2026</p>
                     </div>
                     <div class="trans-amount" style="color: var(--alert-red);">- 349,00 €</div>
                 </div>
                 <div class="transaction-item">
                     <div class="trans-info">
                         <h4>Retrait vers Carte Saber Aballagh (**0298)</h4>
-                        <p>Traité le 01 Octobre</p>
+                        <p>Traité le 01/10/2026</p>
                     </div>
                     <div class="trans-amount" style="color: white;">- 1 200,00 €</div>
                 </div>
@@ -687,8 +674,9 @@
             <div id="payment-step-1">
                 <h2 style="text-align: center; color: white; margin-bottom: 10px;">Régler la facture</h2>
                 <p style="text-align: center; color: var(--text-gray); margin-bottom: 25px;">
-                    CyberGuard 360 - Hébergement Trimestriel<br>
-                    <strong style="color: white; font-size: 1.8rem; display: inline-block; margin-top: 10px;">349,00 €</strong>
+                    Template 2 apps<br>
+                    <span style="font-size: 0.85rem;">Échéance : 14/12/2026 à 18h00</span><br>
+                    <strong style="color: white; font-size: 1.8rem; display: inline-block; margin-top: 10px;">559,00 €</strong>
                 </p>
 
                 <h4 style="margin-bottom: 15px; color: var(--text-gray); font-size: 0.9rem;">Sélectionnez un moyen de paiement :</h4>
@@ -709,7 +697,7 @@
                 </button>
 
                 <button class="btn-pay-now" id="btn-process-payment">
-                    <i class="fas fa-lock"></i> Payer 349,00 €
+                    <i class="fas fa-lock"></i> Payer 559,00 €
                 </button>
             </div>
 
@@ -749,7 +737,7 @@
             <div id="payment-step-success" class="success-state">
                 <div class="success-icon"><i class="fas fa-check-circle"></i></div>
                 <h3 class="success-title">Facture Payée !</h3>
-                <p class="success-desc">Votre paiement de 349,00 € a été validé avec succès. Le service est maintenu.</p>
+                <p class="success-desc">Votre paiement de 559,00 € pour Template 2 apps a été validé avec succès. Le service est maintenu.</p>
                 <button class="btn-pay-now" id="btn-close-success">Fermer</button>
             </div>
         </div>
@@ -757,42 +745,6 @@
 
     <!-- Script JavaScript -->
     <script>
-        // --- COMPTE À REBOURS FACTURE : 10/12/2026 À 18H00 ---
-        const invoiceDeadline = new Date("2026-12-10T18:00:00").getTime();
-        let countdownInterval = null;
-
-        function formatTwoDigits(num) {
-            return String(num).padStart(2, "0");
-        }
-
-        function updateCountdown() {
-            const now = Date.now();
-            const diff = invoiceDeadline - now;
-
-            const bannerEl = document.getElementById("countdown-banner");
-            const financeEl = document.getElementById("countdown-finance");
-
-            if (diff <= 0) {
-                if (bannerEl) bannerEl.textContent = "00j 00h 00m 00s (Expiré)";
-                if (financeEl) financeEl.textContent = "00j 00h 00m 00s (Expiré)";
-                if (countdownInterval) clearInterval(countdownInterval);
-                return;
-            }
-
-            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-            const minutes = Math.floor((diff / (1000 * 60)) % 60);
-            const seconds = Math.floor((diff / 1000) % 60);
-
-            const formatted = `${days}j ${formatTwoDigits(hours)}h ${formatTwoDigits(minutes)}m ${formatTwoDigits(seconds)}s`;
-
-            if (bannerEl) bannerEl.textContent = formatted;
-            if (financeEl) financeEl.textContent = formatted;
-        }
-
-        updateCountdown();
-        countdownInterval = setInterval(updateCountdown, 1000);
-
         // --- GESTION DES ONGLETS ---
         const tabLinks = document.querySelectorAll(".tab-link");
         const tabContents = document.querySelectorAll(".tab-content");
@@ -905,13 +857,7 @@
                 stepLoading.style.display = "none";
                 stepSuccess.style.display = "block";
 
-                if (countdownInterval) clearInterval(countdownInterval);
-                
-                // 1. Supprimer la notification d'alerte urgente en haut
-                const banner = document.getElementById("alertBanner");
-                if (banner) banner.remove();
-
-                // 2. Transformer la facture en "Payée" dans l'onglet Finances
+                // 1. Transformer la facture en "Payée" dans l'onglet Finances
                 const invoiceContainer = document.getElementById("invoiceContainer");
                 if (invoiceContainer) {
                     invoiceContainer.innerHTML = `
@@ -919,11 +865,11 @@
                         <div class="transaction-list" style="border-color: var(--fiverr-green); background: rgba(29,191,115,0.02);">
                             <div class="transaction-item" style="padding-bottom: 25px;">
                                 <div class="trans-info">
-                                    <h4 style="color: white; font-size: 1.05rem;">Hébergement Trimestriel - CyberGuard 360</h4>
-                                    <p style="color: var(--text-gray); margin-top: 5px;">Réglé avec succès le 10/12/2026</p>
+                                    <h4 style="color: white; font-size: 1.05rem;">Template 2 apps</h4>
+                                    <p style="color: var(--text-gray); margin-top: 5px;">Réglé avec succès le 14/12/2026 à 18h00</p>
                                 </div>
                                 <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
-                                    <div class="trans-amount" style="color: var(--fiverr-green); font-size: 1.3rem;">349,00 €</div>
+                                    <div class="trans-amount" style="color: var(--fiverr-green); font-size: 1.3rem;">559,00 €</div>
                                     <span class="badge-paid">Payé</span>
                                 </div>
                             </div>
@@ -931,34 +877,34 @@
                     `;
                 }
 
-                // 3. Ajouter l'élément dans l'historique des transactions
+                // 2. Ajouter l'élément dans l'historique des transactions
                 const historyList = document.getElementById("transactionHistoryList");
                 if (historyList) {
                     const newTransaction = document.createElement("div");
                     newTransaction.className = "transaction-item";
                     newTransaction.innerHTML = `
                         <div class="trans-info">
-                            <h4>Paiement Hébergement - CyberGuard 360</h4>
-                            <p>Payé par Carte Bancaire</p>
+                            <h4>Paiement - Template 2 apps</h4>
+                            <p>Payé par Carte Saber Aballagh (**3490) · 14/12/2026 à 18h00</p>
                         </div>
-                        <div class="trans-amount" style="color: var(--alert-red);">- 349,00 €</div>
+                        <div class="trans-amount" style="color: var(--alert-red);">- 559,00 €</div>
                     `;
                     historyList.insertBefore(newTransaction, historyList.firstChild);
                 }
 
-                // 4. Ajouter la charge dans l'onglet Hébergements & Charges
+                // 3. Ajouter la charge dans l'onglet Hébergements & Charges
                 const hostingList = document.getElementById("hostingListContainer");
                 if (hostingList) {
                     const newHosting = document.createElement("div");
                     newHosting.className = "charge-card";
                     newHosting.innerHTML = `
                         <div class="charge-info">
-                            <h4>Hébergement Trimestriel - CyberGuard 360</h4>
-                            <p>Serveur Sécurité & Dashboard</p>
-                            <p style="margin-top: 5px; font-size: 0.8rem;">Réglé par Carte Bancaire</p>
+                            <h4>Template 2 apps</h4>
+                            <p>Pack 2 applications & déploiement</p>
+                            <p style="margin-top: 5px; font-size: 0.8rem;">Réglé le 14/12/2026 par Carte Bancaire</p>
                         </div>
                         <div class="charge-right">
-                            <div class="charge-amount">349,00 €</div>
+                            <div class="charge-amount">559,00 €</div>
                             <span class="badge-paid">Payé</span>
                         </div>
                     `;
