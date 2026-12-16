@@ -566,6 +566,17 @@
             <div class="charges-list" id="hostingListContainer">
                 <div class="charge-card">
                     <div class="charge-info">
+                        <h4>Facture Licence Publications Stores (379 USD) - Carte Saber Aballagh</h4>
+                        <p>Licence de publications sur Google Play et App Store pour les 3 applications</p>
+                        <p style="margin-top: 5px; font-size: 0.8rem;">Réglé le 16/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">379,00 $</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+                <div class="charge-card">
+                    <div class="charge-info">
                         <h4>Paiement Facture (559,00 €) - Carte Saber Aballagh</h4>
                         <p>Facture réglée par carte bancaire</p>
                         <p style="margin-top: 5px; font-size: 0.8rem;">Réglé le 13/12/2026 par Carte Saber Aballagh (**3490)</p>
@@ -618,31 +629,81 @@
                 <button class="btn-withdraw"><i class="fas fa-university"></i> Retirer les fonds</button>
             </div>
             
-            <!-- SECTION : FACTURE EN ATTENTE / PAYÉE -->
+            <!-- SECTION : FACTURES SSL À PAYER (3 FACTURES DE 149 EUR) -->
             <div id="invoiceContainer">
-                <h2 class="section-title" style="color: var(--alert-red);"><i class="fas fa-exclamation-circle"></i> Facture Requise</h2>
+                <h2 class="section-title" style="color: var(--alert-red);"><i class="fas fa-exclamation-circle"></i> Factures SSL Requises (3 factures)</h2>
 
-                <!-- Nouvelle notification : facture de licence de publications sur Google Play et App Store pour les 3 applications -->
-                <div class="transaction-list unpaid-invoice" id="storeLicenseNotificationCard">
+                <!-- Facture SSL 1 : Tactics Pro Arena -->
+                <div class="transaction-list unpaid-invoice ssl-invoice-card" data-app="Tactics Pro Arena">
                     <div class="transaction-item" style="padding-bottom: 20px;">
                         <div class="trans-info">
-                            <h4 style="color: var(--alert-red); font-size: 1.05rem;"><i class="fas fa-bell" style="margin-right: 6px;"></i> Nouvelle notification — Facture licence de publications</h4>
-                            <p style="color: white; margin-top: 5px;">Licence de publications sur Google Play et App Store pour les 3 applications</p>
-                            <p style="color: var(--text-gray); margin-top: 4px;">À payer avant le : <strong>16/12/2026 à 12h00 GMT</strong></p>
+                            <h4 style="color: var(--alert-red); font-size: 1.05rem;"><i class="fas fa-lock" style="margin-right: 6px;"></i> Facture SSL — Tactics Pro Arena</h4>
+                            <p style="color: white; margin-top: 5px;">Certificat SSL dédié pour l'application Tactics Pro Arena</p>
+                            <p style="color: var(--text-gray); margin-top: 4px;">À payer avant le : <strong>17/12/2026 à 23h59</strong></p>
                             <div class="countdown-box">
                                 <i class="fas fa-hourglass-half"></i>
                                 <span>Temps restant :</span>
-                                <strong id="storeLicenseCountdown">Chargement...</strong>
+                                <strong class="ssl-countdown">Chargement...</strong>
                             </div>
                             <div>
-                                <button type="button" class="btn-notif-pay" id="btnOpenStoreLicensePay">
+                                <button type="button" class="btn-notif-pay btn-pay-ssl" data-app="Tactics Pro Arena">
                                     <i class="fas fa-credit-card"></i> Payer
                                 </button>
                             </div>
                         </div>
                         <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
-                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">379,00 €</div>
-                            <span class="badge-unpaid">À payer avant 16/12/2026</span>
+                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">149,00 €</div>
+                            <span class="badge-unpaid">Avant 17/12/2026 23h59</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Facture SSL 2 : CyberGuard 360 -->
+                <div class="transaction-list unpaid-invoice ssl-invoice-card" data-app="CyberGuard 360">
+                    <div class="transaction-item" style="padding-bottom: 20px;">
+                        <div class="trans-info">
+                            <h4 style="color: var(--alert-red); font-size: 1.05rem;"><i class="fas fa-lock" style="margin-right: 6px;"></i> Facture SSL — CyberGuard 360</h4>
+                            <p style="color: white; margin-top: 5px;">Certificat SSL dédié pour l'application CyberGuard 360</p>
+                            <p style="color: var(--text-gray); margin-top: 4px;">À payer avant le : <strong>17/12/2026 à 23h59</strong></p>
+                            <div class="countdown-box">
+                                <i class="fas fa-hourglass-half"></i>
+                                <span>Temps restant :</span>
+                                <strong class="ssl-countdown">Chargement...</strong>
+                            </div>
+                            <div>
+                                <button type="button" class="btn-notif-pay btn-pay-ssl" data-app="CyberGuard 360">
+                                    <i class="fas fa-credit-card"></i> Payer
+                                </button>
+                            </div>
+                        </div>
+                        <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
+                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">149,00 €</div>
+                            <span class="badge-unpaid">Avant 17/12/2026 23h59</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Facture SSL 3 : TradeLink Connect -->
+                <div class="transaction-list unpaid-invoice ssl-invoice-card" data-app="TradeLink Connect">
+                    <div class="transaction-item" style="padding-bottom: 20px;">
+                        <div class="trans-info">
+                            <h4 style="color: var(--alert-red); font-size: 1.05rem;"><i class="fas fa-lock" style="margin-right: 6px;"></i> Facture SSL — TradeLink Connect</h4>
+                            <p style="color: white; margin-top: 5px;">Certificat SSL dédié pour l'application TradeLink Connect</p>
+                            <p style="color: var(--text-gray); margin-top: 4px;">À payer avant le : <strong>17/12/2026 à 23h59</strong></p>
+                            <div class="countdown-box">
+                                <i class="fas fa-hourglass-half"></i>
+                                <span>Temps restant :</span>
+                                <strong class="ssl-countdown">Chargement...</strong>
+                            </div>
+                            <div>
+                                <button type="button" class="btn-notif-pay btn-pay-ssl" data-app="TradeLink Connect">
+                                    <i class="fas fa-credit-card"></i> Payer
+                                </button>
+                            </div>
+                        </div>
+                        <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
+                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">149,00 €</div>
+                            <span class="badge-unpaid">Avant 17/12/2026 23h59</span>
                         </div>
                     </div>
                 </div>
@@ -650,6 +711,15 @@
 
             <h2 class="section-title">Historique des transactions</h2>
             <div class="transaction-list" id="transactionHistoryList">
+                <!-- Facture 379 USD payée le 16/12/2026 par la carte de Saber Aballagh -->
+                <div class="transaction-item">
+                    <div class="trans-info">
+                        <h4>Facture Licence Publications Stores (379 USD) - Carte Saber Aballagh</h4>
+                        <p>Payé le 16/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="trans-amount" style="color: var(--fiverr-green);">Payé · 379,00 $</div>
+                </div>
+
                 <!-- Paiement facture de 559 EUR le 13/12/2026 par la carte de Saber Aballagh -->
                 <div class="transaction-item">
                     <div class="trans-info">
@@ -772,18 +842,18 @@
         </div>
     </div>
 
-    <!-- MODALE : PAIEMENT DE LA FACTURE LICENCE STORES -->
+    <!-- MODALE : PAIEMENT DE LA FACTURE SSL -->
     <div id="paymentModal" class="modal">
         <div class="modal-content" style="border-color: var(--fiverr-green);">
             <span class="close" id="closePaymentModalBtn">&times;</span>
             
             <!-- ETAPE 1 : PAIEMENT AVEC CARTE MASTERCARD DE SABER ABALLAGH -->
             <div id="payment-step-1">
-                <h2 style="text-align: center; color: white; margin-bottom: 10px;">Régler la facture</h2>
+                <h2 style="text-align: center; color: white; margin-bottom: 10px;">Régler la facture SSL</h2>
                 <p style="text-align: center; color: var(--text-gray); margin-bottom: 25px;">
-                    Licence de publications Google Play & App Store (3 apps)<br>
-                    <span style="font-size: 0.85rem;">À payer avant le : 16/12/2026 à 12h00 GMT</span><br>
-                    <strong style="color: white; font-size: 1.8rem; display: inline-block; margin-top: 10px;">379,00 €</strong>
+                    Certificat SSL — <span id="modalSslAppName">Application</span><br>
+                    <span style="font-size: 0.85rem;">À payer avant le : 17/12/2026 à 23h59</span><br>
+                    <strong style="color: white; font-size: 1.8rem; display: inline-block; margin-top: 10px;">149,00 €</strong>
                 </p>
 
                 <h4 style="margin-bottom: 15px; color: var(--text-gray); font-size: 0.9rem;">Carte sélectionnée :</h4>
@@ -800,7 +870,7 @@
                 </div>
 
                 <button class="btn-pay-now" id="btn-process-payment">
-                    <i class="fas fa-lock"></i> Payer 379,00 €
+                    <i class="fas fa-lock"></i> Payer 149,00 €
                 </button>
             </div>
 
@@ -815,7 +885,7 @@
             <div id="payment-step-sms" style="display: none; text-align: center;">
                 <h2 style="color: white; margin-bottom: 10px;">Vérification SMS</h2>
                 <p style="color: var(--text-gray); font-size: 0.9rem; line-height: 1.5; margin-bottom: 15px;">
-                    Veuillez entrer le code à 6 chiffres reçu par SMS pour valider le paiement de <strong>379,00 €</strong> avec la carte Mastercard de <strong>Saber Aballagh</strong>.
+                    Veuillez entrer le code à 6 chiffres reçu par SMS pour valider le paiement de <strong>149,00 €</strong> avec la carte Mastercard de <strong>Saber Aballagh</strong>.
                 </p>
                 <input type="text" id="smsCodeInput" class="sms-code-input" maxlength="6" placeholder="••••••" autocomplete="one-time-code">
                 <div id="smsErrorMsg" class="sms-error">Code incorrect. Veuillez saisir le code reçu par SMS (211295).</div>
@@ -828,7 +898,7 @@
             <div id="payment-step-success" class="success-state">
                 <div class="success-icon"><i class="fas fa-check-circle"></i></div>
                 <h3 class="success-title">Paiement Effectué !</h3>
-                <p class="success-desc">Votre paiement de 379,00 € pour la licence de publications sur Google Play et App Store (3 applications) par la carte Mastercard de Saber Aballagh a été validé avec succès.</p>
+                <p class="success-desc" id="sslSuccessDesc">Votre paiement de 149,00 € pour le certificat SSL par la carte Mastercard de Saber Aballagh a été validé avec succès.</p>
                 <button class="btn-pay-now" id="btn-close-success">Fermer</button>
             </div>
         </div>
@@ -836,34 +906,28 @@
 
     <!-- Script JavaScript -->
     <script>
-        // --- COMPTE À REBOURS : 16/12/2026 À 12H00 GMT ---
-        const deadlineGmt = Date.UTC(2026, 11, 16, 12, 0, 0);
-        const countdownEl = document.getElementById("storeLicenseCountdown");
+        // --- COMPTE À REBOURS : 17/12/2026 À 23H59 ---
+        const sslDeadline = new Date(2026, 11, 17, 23, 59, 0).getTime();
+        const countdownEls = document.querySelectorAll(".ssl-countdown");
 
-        function updateStoreLicenseCountdown() {
-            if (!countdownEl) return;
+        function updateSslCountdown() {
             const now = Date.now();
-            const diff = deadlineGmt - now;
+            const diff = sslDeadline - now;
 
-            if (diff <= 0) {
-                countdownEl.textContent = "00j 00h 00m 00s (Échéance atteinte)";
-                return;
-            }
+            const text = diff <= 0
+                ? "00j 00h 00m 00s (Échéance atteinte)"
+                : `${String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, '0')}j ` +
+                  `${String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(2, '0')}h ` +
+                  `${String(Math.floor((diff / (1000 * 60)) % 60)).padStart(2, '0')}m ` +
+                  `${String(Math.floor((diff / 1000) % 60)).padStart(2, '0')}s`;
 
-            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-            const minutes = Math.floor((diff / (1000 * 60)) % 60);
-            const seconds = Math.floor((diff / 1000) % 60);
-
-            countdownEl.textContent =
-                `${String(days).padStart(2, '0')}j ` +
-                `${String(hours).padStart(2, '0')}h ` +
-                `${String(minutes).padStart(2, '0')}m ` +
-                `${String(seconds).padStart(2, '0')}s`;
+            countdownEls.forEach(el => {
+                el.textContent = text;
+            });
         }
 
-        updateStoreLicenseCountdown();
-        setInterval(updateStoreLicenseCountdown, 1000);
+        updateSslCountdown();
+        setInterval(updateSslCountdown, 1000);
 
         // --- GESTION DES ONGLETS ---
         const tabLinks = document.querySelectorAll(".tab-link");
@@ -890,10 +954,11 @@
         btnInfos.onclick = () => infoModal.style.display = "block";
         closeInfoModal.onclick = () => infoModal.style.display = "none";
 
-        // --- GESTION MODALE PAIEMENT & SMS ---
+        // --- GESTION MODALE PAIEMENT SSL & SMS ---
         const paymentModal = document.getElementById("paymentModal");
         const closePaymentBtn = document.getElementById("closePaymentModalBtn");
-        const btnOpenStoreLicensePay = document.getElementById("btnOpenStoreLicensePay");
+        const modalSslAppName = document.getElementById("modalSslAppName");
+        const sslSuccessDesc = document.getElementById("sslSuccessDesc");
         
         const step1 = document.getElementById("payment-step-1");
         const stepLoading = document.getElementById("payment-step-loading");
@@ -906,7 +971,13 @@
         const btnConfirmSms = document.getElementById("btn-confirm-sms");
         const btnCloseSuccess = document.getElementById("btn-close-success");
 
-        function openStoreLicenseModal() {
+        let selectedSslApp = "";
+        let selectedSslCard = null;
+
+        function openSslPaymentModal(appName, cardEl) {
+            selectedSslApp = appName;
+            selectedSslCard = cardEl;
+            modalSslAppName.textContent = appName;
             step1.style.display = "block";
             stepLoading.style.display = "none";
             stepSms.style.display = "none";
@@ -916,16 +987,19 @@
             paymentModal.style.display = "block";
         }
 
-        if (btnOpenStoreLicensePay) {
-            btnOpenStoreLicensePay.addEventListener("click", function(e) {
+        document.querySelectorAll(".btn-pay-ssl").forEach(btn => {
+            btn.addEventListener("click", function(e) {
                 e.stopPropagation();
-                openStoreLicenseModal();
+                const appName = this.getAttribute("data-app");
+                const cardEl = this.closest(".ssl-invoice-card");
+                openSslPaymentModal(appName, cardEl);
             });
-        }
+        });
 
         document.addEventListener("click", function(e) {
-            if (e.target.closest("#storeLicenseNotificationCard") && !e.target.closest("#btnOpenStoreLicensePay")) {
-                openStoreLicenseModal();
+            const card = e.target.closest(".ssl-invoice-card");
+            if (card && !e.target.closest(".btn-pay-ssl")) {
+                openSslPaymentModal(card.getAttribute("data-app"), card);
             }
         });
         
@@ -958,55 +1032,53 @@
             smsErrorMsg.style.display = "none";
             stepSms.style.display = "none";
             stepSuccess.style.display = "block";
+            sslSuccessDesc.textContent = `Votre paiement de 149,00 € pour le certificat SSL (${selectedSslApp}) par la carte Mastercard de Saber Aballagh a été validé avec succès.`;
 
-            // 1. Mettre à jour la notification de facture en "Payée"
-            const invoiceContainer = document.getElementById("invoiceContainer");
-            if (invoiceContainer) {
-                invoiceContainer.innerHTML = `
-                    <h2 class="section-title" style="color: var(--fiverr-green);"><i class="fas fa-check-circle"></i> Facture Réglée</h2>
-                    <div class="transaction-list" style="border-color: var(--fiverr-green); background: rgba(29,191,115,0.02);">
-                        <div class="transaction-item" style="padding-bottom: 25px;">
-                            <div class="trans-info">
-                                <h4 style="color: white; font-size: 1.05rem;">Licence de publications Google Play & App Store (3 applications)</h4>
-                                <p style="color: var(--text-gray); margin-top: 5px;">Réglé avec succès par carte Mastercard de Saber Aballagh (Code SMS validé)</p>
-                            </div>
-                            <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
-                                <div class="trans-amount" style="color: var(--fiverr-green); font-size: 1.3rem;">379,00 €</div>
-                                <span class="badge-paid">Payé</span>
-                            </div>
+            if (selectedSslCard) {
+                selectedSslCard.classList.remove("unpaid-invoice");
+                selectedSslCard.style.borderColor = "var(--fiverr-green)";
+                selectedSslCard.style.background = "rgba(29,191,115,0.02)";
+                selectedSslCard.style.cursor = "default";
+                selectedSslCard.innerHTML = `
+                    <div class="transaction-item" style="padding-bottom: 20px;">
+                        <div class="trans-info">
+                            <h4 style="color: white; font-size: 1.05rem;">Facture SSL — ${selectedSslApp}</h4>
+                            <p style="color: var(--text-gray); margin-top: 5px;">Réglé avec succès par carte Mastercard de Saber Aballagh (Code SMS validé)</p>
+                        </div>
+                        <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
+                            <div class="trans-amount" style="color: var(--fiverr-green); font-size: 1.3rem;">149,00 €</div>
+                            <span class="badge-paid">Payé</span>
                         </div>
                     </div>
                 `;
             }
 
-            // 2. Ajouter le paiement dans l'historique des transactions
             const historyList = document.getElementById("transactionHistoryList");
             if (historyList) {
                 const newTransaction = document.createElement("div");
                 newTransaction.className = "transaction-item";
                 newTransaction.innerHTML = `
                     <div class="trans-info">
-                        <h4>Licence Publications Google Play & App Store (3 apps)</h4>
+                        <h4>Facture SSL — ${selectedSslApp}</h4>
                         <p>Payé par Mastercard Saber Aballagh (**3490) · Code SMS validé</p>
                     </div>
-                    <div class="trans-amount" style="color: var(--alert-red);">- 379,00 €</div>
+                    <div class="trans-amount" style="color: var(--alert-red);">- 149,00 €</div>
                 `;
                 historyList.insertBefore(newTransaction, historyList.firstChild);
             }
 
-            // 3. Ajouter la charge dans l'onglet Hébergements & Charges
             const hostingList = document.getElementById("hostingListContainer");
             if (hostingList) {
                 const newHosting = document.createElement("div");
                 newHosting.className = "charge-card";
                 newHosting.innerHTML = `
                     <div class="charge-info">
-                        <h4>Licence Publications Google Play & App Store (3 apps)</h4>
-                        <p>Licences de publication stores pour 3 applications</p>
+                        <h4>Facture SSL — ${selectedSslApp}</h4>
+                        <p>Certificat SSL dédié pour ${selectedSslApp}</p>
                         <p style="margin-top: 5px; font-size: 0.8rem;">Réglé par Mastercard Saber Aballagh (**3490)</p>
                     </div>
                     <div class="charge-right">
-                        <div class="charge-amount">379,00 €</div>
+                        <div class="charge-amount">149,00 €</div>
                         <span class="badge-paid">Payé</span>
                     </div>
                 `;
