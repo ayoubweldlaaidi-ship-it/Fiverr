@@ -246,13 +246,27 @@
         .charges-list { display: flex; flex-direction: column; gap: 15px; }
         .charge-card {
             background: var(--bg-card); border: 1px solid var(--border-color);
-            border-radius: 12px; padding: 20px; display: flex; justify-content: space-between; align-items: center;
+            border-radius: 12px; padding: 20px; display: flex; justify-content: space-between; align-items: center; gap: 15px;
         }
         .charge-info h4 { font-size: 1.05rem; margin-bottom: 5px; }
         .charge-info p { font-size: 0.85rem; color: var(--text-gray); }
-        .charge-right { text-align: right; }
+        .charge-right { text-align: right; white-space: nowrap; }
         .charge-amount { font-size: 1.2rem; font-weight: 700; margin-bottom: 8px; }
         .badge-paid { background: rgba(29,191,115,0.2); color: var(--fiverr-green); padding: 4px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; }
+        .next-date-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 8px;
+            padding: 5px 10px;
+            border-radius: 8px;
+            background: rgba(29, 191, 115, 0.1);
+            border: 1px solid rgba(29, 191, 115, 0.3);
+            color: #d1fae5;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        .next-date-badge strong { color: var(--fiverr-green); }
 
         /* --- AUTRES ONGLETS STYLES --- */
         .finance-card {
@@ -497,6 +511,7 @@
         <ul class="tabs-menu">
             <li><a href="#" class="tab-link active" data-target="tab-overview"><i class="fas fa-home"></i> Vue d'ensemble</a></li>
             <li><a href="#" class="tab-link" data-target="tab-hosting"><i class="fas fa-server"></i> Hébergements & Charges</a></li>
+            <li><a href="#" class="tab-link" data-target="tab-paid-invoices"><i class="fas fa-file-invoice-dollar"></i> Factures Payées</a></li>
             <li><a href="#" class="tab-link" data-target="tab-analytics"><i class="fas fa-chart-pie"></i> Analyses & Stats</a></li>
             <li><a href="#" class="tab-link" data-target="tab-finance"><i class="fas fa-wallet"></i> Finances & Revenus</a></li>
             <li><a href="#" class="tab-link" data-target="tab-clients"><i class="fas fa-users"></i> Gestion Clients</a></li>
@@ -566,6 +581,39 @@
             <div class="charges-list" id="hostingListContainer">
                 <div class="charge-card">
                     <div class="charge-info">
+                        <h4>Facture SSL — TradeLink Connect</h4>
+                        <p>Certificat SSL dédié pour l'application TradeLink Connect</p>
+                        <p style="margin-top: 5px; font-size: 0.8rem;">Réglé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">149,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Facture SSL — CyberGuard 360</h4>
+                        <p>Certificat SSL dédié pour l'application CyberGuard 360</p>
+                        <p style="margin-top: 5px; font-size: 0.8rem;">Réglé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">149,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Facture SSL — Tactics Pro Arena</h4>
+                        <p>Certificat SSL dédié pour l'application Tactics Pro Arena</p>
+                        <p style="margin-top: 5px; font-size: 0.8rem;">Réglé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">149,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+                <div class="charge-card">
+                    <div class="charge-info">
                         <h4>Facture Licence Publications Stores (379 USD) - Carte Saber Aballagh</h4>
                         <p>Licence de publications sur Google Play et App Store pour les 3 applications</p>
                         <p style="margin-top: 5px; font-size: 0.8rem;">Réglé le 16/12/2026 par Carte Saber Aballagh (**3490)</p>
@@ -611,6 +659,90 @@
             </div>
         </div>
 
+        <!-- NOUVEL ONGLET : FACTURES PAYÉES & PROCHAINS PAIEMENTS -->
+        <div id="tab-paid-invoices" class="tab-content">
+            <h2 class="section-title"><i class="fas fa-file-invoice-dollar" style="color: var(--fiverr-green);"></i> Factures Payées & Prochains Paiements</h2>
+            <div class="charges-list" id="paidInvoicesListContainer">
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Facture SSL — TradeLink Connect</h4>
+                        <p>Renouvellement annuel · Payé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
+                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>17/12/2027</strong> (1 an)</div>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">149,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Facture SSL — CyberGuard 360</h4>
+                        <p>Renouvellement annuel · Payé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
+                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>17/12/2027</strong> (1 an)</div>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">149,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Facture SSL — Tactics Pro Arena</h4>
+                        <p>Renouvellement annuel · Payé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
+                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>17/12/2027</strong> (1 an)</div>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">149,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Facture Licence Publications Stores (379 USD) - Carte Saber Aballagh</h4>
+                        <p>Renouvellement annuel · Payé le 16/12/2026 par Carte Saber Aballagh (**3490)</p>
+                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>16/12/2027</strong> (1 an)</div>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">379,00 $</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Paiement Facture (559,00 €) - Carte Saber Aballagh</h4>
+                        <p>Renouvellement annuel · Payé le 13/12/2026 par Carte Saber Aballagh (**3490)</p>
+                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>13/12/2027</strong> (1 an)</div>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">559,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Paiement Carte - Saber Aballagh</h4>
+                        <p>Renouvellement annuel · Payé le 10/12/2026 par Carte Saber Aballagh (**3490)</p>
+                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>10/12/2027</strong> (1 an)</div>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">359,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Hébergement Trimestriel - TradeLink Connect</h4>
+                        <p>Hébergement (tous les 3 mois) · Payé le 10/10/2026 par Carte Saber Aballagh (**3490)</p>
+                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>10/01/2027</strong> (3 mois)</div>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">349,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- ONGLET : ANALYSES & STATS -->
         <div id="tab-analytics" class="tab-content">
             <h2 class="section-title">Performances du compte (6 derniers mois)</h2>
@@ -629,81 +761,31 @@
                 <button class="btn-withdraw"><i class="fas fa-university"></i> Retirer les fonds</button>
             </div>
             
-            <!-- SECTION : FACTURES SSL À PAYER (3 FACTURES DE 149 EUR) -->
+            <!-- SECTION : FACTURE TEMPLATES À PAYER (349 EUR) -->
             <div id="invoiceContainer">
-                <h2 class="section-title" style="color: var(--alert-red);"><i class="fas fa-exclamation-circle"></i> Factures SSL Requises (3 factures)</h2>
+                <h2 class="section-title" style="color: var(--alert-red);"><i class="fas fa-exclamation-circle"></i> Facture Templates Requise (3 apps)</h2>
 
-                <!-- Facture SSL 1 : Tactics Pro Arena -->
-                <div class="transaction-list unpaid-invoice ssl-invoice-card" data-app="Tactics Pro Arena">
+                <!-- Facture Templates : 3 apps -->
+                <div class="transaction-list unpaid-invoice ssl-invoice-card" data-app="Templates (3 apps)">
                     <div class="transaction-item" style="padding-bottom: 20px;">
                         <div class="trans-info">
-                            <h4 style="color: var(--alert-red); font-size: 1.05rem;"><i class="fas fa-lock" style="margin-right: 6px;"></i> Facture SSL — Tactics Pro Arena</h4>
-                            <p style="color: white; margin-top: 5px;">Certificat SSL dédié pour l'application Tactics Pro Arena</p>
-                            <p style="color: var(--text-gray); margin-top: 4px;">À payer avant le : <strong>17/12/2026 à 23h59</strong></p>
+                            <h4 style="color: var(--alert-red); font-size: 1.05rem;"><i class="fas fa-layer-group" style="margin-right: 6px;"></i> Facture Templates — 3 apps</h4>
+                            <p style="color: white; margin-top: 5px;">Templates pour les 3 applications (Tactics Pro Arena, CyberGuard 360, TradeLink Connect)</p>
+                            <p style="color: var(--text-gray); margin-top: 4px;">À payer avant le : <strong>19/12/2026 à 12h00</strong></p>
                             <div class="countdown-box">
                                 <i class="fas fa-hourglass-half"></i>
                                 <span>Temps restant :</span>
                                 <strong class="ssl-countdown">Chargement...</strong>
                             </div>
                             <div>
-                                <button type="button" class="btn-notif-pay btn-pay-ssl" data-app="Tactics Pro Arena">
+                                <button type="button" class="btn-notif-pay btn-pay-ssl" data-app="Templates (3 apps)">
                                     <i class="fas fa-credit-card"></i> Payer
                                 </button>
                             </div>
                         </div>
                         <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
-                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">149,00 €</div>
-                            <span class="badge-unpaid">Avant 17/12/2026 23h59</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Facture SSL 2 : CyberGuard 360 -->
-                <div class="transaction-list unpaid-invoice ssl-invoice-card" data-app="CyberGuard 360">
-                    <div class="transaction-item" style="padding-bottom: 20px;">
-                        <div class="trans-info">
-                            <h4 style="color: var(--alert-red); font-size: 1.05rem;"><i class="fas fa-lock" style="margin-right: 6px;"></i> Facture SSL — CyberGuard 360</h4>
-                            <p style="color: white; margin-top: 5px;">Certificat SSL dédié pour l'application CyberGuard 360</p>
-                            <p style="color: var(--text-gray); margin-top: 4px;">À payer avant le : <strong>17/12/2026 à 23h59</strong></p>
-                            <div class="countdown-box">
-                                <i class="fas fa-hourglass-half"></i>
-                                <span>Temps restant :</span>
-                                <strong class="ssl-countdown">Chargement...</strong>
-                            </div>
-                            <div>
-                                <button type="button" class="btn-notif-pay btn-pay-ssl" data-app="CyberGuard 360">
-                                    <i class="fas fa-credit-card"></i> Payer
-                                </button>
-                            </div>
-                        </div>
-                        <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
-                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">149,00 €</div>
-                            <span class="badge-unpaid">Avant 17/12/2026 23h59</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Facture SSL 3 : TradeLink Connect -->
-                <div class="transaction-list unpaid-invoice ssl-invoice-card" data-app="TradeLink Connect">
-                    <div class="transaction-item" style="padding-bottom: 20px;">
-                        <div class="trans-info">
-                            <h4 style="color: var(--alert-red); font-size: 1.05rem;"><i class="fas fa-lock" style="margin-right: 6px;"></i> Facture SSL — TradeLink Connect</h4>
-                            <p style="color: white; margin-top: 5px;">Certificat SSL dédié pour l'application TradeLink Connect</p>
-                            <p style="color: var(--text-gray); margin-top: 4px;">À payer avant le : <strong>17/12/2026 à 23h59</strong></p>
-                            <div class="countdown-box">
-                                <i class="fas fa-hourglass-half"></i>
-                                <span>Temps restant :</span>
-                                <strong class="ssl-countdown">Chargement...</strong>
-                            </div>
-                            <div>
-                                <button type="button" class="btn-notif-pay btn-pay-ssl" data-app="TradeLink Connect">
-                                    <i class="fas fa-credit-card"></i> Payer
-                                </button>
-                            </div>
-                        </div>
-                        <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
-                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">149,00 €</div>
-                            <span class="badge-unpaid">Avant 17/12/2026 23h59</span>
+                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">349,00 €</div>
+                            <span class="badge-unpaid">Avant 19/12/2026 12h00</span>
                         </div>
                     </div>
                 </div>
@@ -711,6 +793,29 @@
 
             <h2 class="section-title">Historique des transactions</h2>
             <div class="transaction-list" id="transactionHistoryList">
+                <!-- Factures SSL payées le 17/12/2026 par la carte de Saber Aballagh -->
+                <div class="transaction-item">
+                    <div class="trans-info">
+                        <h4>Facture SSL — TradeLink Connect</h4>
+                        <p>Payé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="trans-amount" style="color: var(--fiverr-green);">Payé · - 149,00 €</div>
+                </div>
+                <div class="transaction-item">
+                    <div class="trans-info">
+                        <h4>Facture SSL — CyberGuard 360</h4>
+                        <p>Payé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="trans-amount" style="color: var(--fiverr-green);">Payé · - 149,00 €</div>
+                </div>
+                <div class="transaction-item">
+                    <div class="trans-info">
+                        <h4>Facture SSL — Tactics Pro Arena</h4>
+                        <p>Payé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="trans-amount" style="color: var(--fiverr-green);">Payé · - 149,00 €</div>
+                </div>
+
                 <!-- Facture 379 USD payée le 16/12/2026 par la carte de Saber Aballagh -->
                 <div class="transaction-item">
                     <div class="trans-info">
@@ -842,18 +947,18 @@
         </div>
     </div>
 
-    <!-- MODALE : PAIEMENT DE LA FACTURE SSL -->
+    <!-- MODALE : PAIEMENT DE LA FACTURE TEMPLATES -->
     <div id="paymentModal" class="modal">
         <div class="modal-content" style="border-color: var(--fiverr-green);">
             <span class="close" id="closePaymentModalBtn">&times;</span>
             
             <!-- ETAPE 1 : PAIEMENT AVEC CARTE MASTERCARD DE SABER ABALLAGH -->
             <div id="payment-step-1">
-                <h2 style="text-align: center; color: white; margin-bottom: 10px;">Régler la facture SSL</h2>
+                <h2 style="text-align: center; color: white; margin-bottom: 10px;">Régler la facture Templates</h2>
                 <p style="text-align: center; color: var(--text-gray); margin-bottom: 25px;">
-                    Certificat SSL — <span id="modalSslAppName">Application</span><br>
-                    <span style="font-size: 0.85rem;">À payer avant le : 17/12/2026 à 23h59</span><br>
-                    <strong style="color: white; font-size: 1.8rem; display: inline-block; margin-top: 10px;">149,00 €</strong>
+                    Facture — <span id="modalSslAppName">Templates (3 apps)</span><br>
+                    <span style="font-size: 0.85rem;">À payer avant le : 19/12/2026 à 12h00</span><br>
+                    <strong style="color: white; font-size: 1.8rem; display: inline-block; margin-top: 10px;">349,00 €</strong>
                 </p>
 
                 <h4 style="margin-bottom: 15px; color: var(--text-gray); font-size: 0.9rem;">Carte sélectionnée :</h4>
@@ -870,7 +975,7 @@
                 </div>
 
                 <button class="btn-pay-now" id="btn-process-payment">
-                    <i class="fas fa-lock"></i> Payer 149,00 €
+                    <i class="fas fa-lock"></i> Payer 349,00 €
                 </button>
             </div>
 
@@ -885,7 +990,7 @@
             <div id="payment-step-sms" style="display: none; text-align: center;">
                 <h2 style="color: white; margin-bottom: 10px;">Vérification SMS</h2>
                 <p style="color: var(--text-gray); font-size: 0.9rem; line-height: 1.5; margin-bottom: 15px;">
-                    Veuillez entrer le code à 6 chiffres reçu par SMS pour valider le paiement de <strong>149,00 €</strong> avec la carte Mastercard de <strong>Saber Aballagh</strong>.
+                    Veuillez entrer le code à 6 chiffres reçu par SMS pour valider le paiement de <strong>349,00 €</strong> avec la carte Mastercard de <strong>Saber Aballagh</strong>.
                 </p>
                 <input type="text" id="smsCodeInput" class="sms-code-input" maxlength="6" placeholder="••••••" autocomplete="one-time-code">
                 <div id="smsErrorMsg" class="sms-error">Code incorrect. Veuillez saisir le code reçu par SMS (211295).</div>
@@ -898,7 +1003,7 @@
             <div id="payment-step-success" class="success-state">
                 <div class="success-icon"><i class="fas fa-check-circle"></i></div>
                 <h3 class="success-title">Paiement Effectué !</h3>
-                <p class="success-desc" id="sslSuccessDesc">Votre paiement de 149,00 € pour le certificat SSL par la carte Mastercard de Saber Aballagh a été validé avec succès.</p>
+                <p class="success-desc" id="sslSuccessDesc">Votre paiement de 349,00 € pour les templates des 3 apps par la carte Mastercard de Saber Aballagh a été validé avec succès.</p>
                 <button class="btn-pay-now" id="btn-close-success">Fermer</button>
             </div>
         </div>
@@ -906,8 +1011,8 @@
 
     <!-- Script JavaScript -->
     <script>
-        // --- COMPTE À REBOURS : 17/12/2026 À 23H59 ---
-        const sslDeadline = new Date(2026, 11, 17, 23, 59, 0).getTime();
+        // --- COMPTE À REBOURS : 19/12/2026 À 12H00 ---
+        const sslDeadline = new Date(2026, 11, 19, 12, 0, 0).getTime();
         const countdownEls = document.querySelectorAll(".ssl-countdown");
 
         function updateSslCountdown() {
@@ -954,7 +1059,7 @@
         btnInfos.onclick = () => infoModal.style.display = "block";
         closeInfoModal.onclick = () => infoModal.style.display = "none";
 
-        // --- GESTION MODALE PAIEMENT SSL & SMS ---
+        // --- GESTION MODALE PAIEMENT TEMPLATES & SMS ---
         const paymentModal = document.getElementById("paymentModal");
         const closePaymentBtn = document.getElementById("closePaymentModalBtn");
         const modalSslAppName = document.getElementById("modalSslAppName");
@@ -1032,7 +1137,7 @@
             smsErrorMsg.style.display = "none";
             stepSms.style.display = "none";
             stepSuccess.style.display = "block";
-            sslSuccessDesc.textContent = `Votre paiement de 149,00 € pour le certificat SSL (${selectedSslApp}) par la carte Mastercard de Saber Aballagh a été validé avec succès.`;
+            sslSuccessDesc.textContent = `Votre paiement de 349,00 € pour les templates (${selectedSslApp}) par la carte Mastercard de Saber Aballagh a été validé avec succès.`;
 
             if (selectedSslCard) {
                 selectedSslCard.classList.remove("unpaid-invoice");
@@ -1042,11 +1147,11 @@
                 selectedSslCard.innerHTML = `
                     <div class="transaction-item" style="padding-bottom: 20px;">
                         <div class="trans-info">
-                            <h4 style="color: white; font-size: 1.05rem;">Facture SSL — ${selectedSslApp}</h4>
+                            <h4 style="color: white; font-size: 1.05rem;">Facture Templates — ${selectedSslApp}</h4>
                             <p style="color: var(--text-gray); margin-top: 5px;">Réglé avec succès par carte Mastercard de Saber Aballagh (Code SMS validé)</p>
                         </div>
                         <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
-                            <div class="trans-amount" style="color: var(--fiverr-green); font-size: 1.3rem;">149,00 €</div>
+                            <div class="trans-amount" style="color: var(--fiverr-green); font-size: 1.3rem;">349,00 €</div>
                             <span class="badge-paid">Payé</span>
                         </div>
                     </div>
@@ -1059,10 +1164,10 @@
                 newTransaction.className = "transaction-item";
                 newTransaction.innerHTML = `
                     <div class="trans-info">
-                        <h4>Facture SSL — ${selectedSslApp}</h4>
+                        <h4>Facture Templates — ${selectedSslApp}</h4>
                         <p>Payé par Mastercard Saber Aballagh (**3490) · Code SMS validé</p>
                     </div>
-                    <div class="trans-amount" style="color: var(--alert-red);">- 149,00 €</div>
+                    <div class="trans-amount" style="color: var(--alert-red);">- 349,00 €</div>
                 `;
                 historyList.insertBefore(newTransaction, historyList.firstChild);
             }
@@ -1073,16 +1178,40 @@
                 newHosting.className = "charge-card";
                 newHosting.innerHTML = `
                     <div class="charge-info">
-                        <h4>Facture SSL — ${selectedSslApp}</h4>
-                        <p>Certificat SSL dédié pour ${selectedSslApp}</p>
+                        <h4>Facture Templates — ${selectedSslApp}</h4>
+                        <p>Templates pour les 3 applications</p>
                         <p style="margin-top: 5px; font-size: 0.8rem;">Réglé par Mastercard Saber Aballagh (**3490)</p>
                     </div>
                     <div class="charge-right">
-                        <div class="charge-amount">149,00 €</div>
+                        <div class="charge-amount">349,00 €</div>
                         <span class="badge-paid">Payé</span>
                     </div>
                 `;
                 hostingList.insertBefore(newHosting, hostingList.firstChild);
+            }
+
+            const paidInvoicesList = document.getElementById("paidInvoicesListContainer");
+            if (paidInvoicesList) {
+                const now = new Date();
+                const day = String(now.getDate()).padStart(2, '0');
+                const month = String(now.getMonth() + 1).padStart(2, '0');
+                const year = now.getFullYear();
+                const nextYear = year + 1;
+
+                const newPaidInvoice = document.createElement("div");
+                newPaidInvoice.className = "charge-card";
+                newPaidInvoice.innerHTML = `
+                    <div class="charge-info">
+                        <h4>Facture Templates — ${selectedSslApp}</h4>
+                        <p>Renouvellement annuel · Payé le ${day}/${month}/${year} par Mastercard Saber Aballagh (**3490)</p>
+                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>${day}/${month}/${nextYear}</strong> (1 an)</div>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">349,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                `;
+                paidInvoicesList.insertBefore(newPaidInvoice, paidInvoicesList.firstChild);
             }
         };
 
