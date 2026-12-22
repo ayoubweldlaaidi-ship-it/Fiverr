@@ -206,6 +206,226 @@
             color: var(--fiverr-green);
         }
 
+        /* --- ONGLET À PROPOS 2026 --- */
+        .journey-banner {
+            background: linear-gradient(135deg, var(--fiverr-dark-green), #121315);
+            border: 1px solid var(--fiverr-green);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 22px;
+        }
+        .journey-banner h3 {
+            font-size: 1.25rem;
+            margin-bottom: 6px;
+            color: var(--text-white);
+        }
+        .journey-banner p {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+        .journey-commission-card {
+            background: rgba(239, 68, 68, 0.08);
+            border: 1px solid var(--alert-red);
+            border-radius: 14px;
+            padding: 22px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+        .journey-commission-card h4 {
+            color: var(--alert-red);
+            font-size: 1.08rem;
+            margin-bottom: 6px;
+        }
+        .journey-commission-card p {
+            color: var(--text-gray);
+            font-size: 0.88rem;
+        }
+        .journey-commission-right {
+            text-align: right;
+        }
+        .journey-commission-amount {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--alert-red);
+            margin-bottom: 8px;
+        }
+
+        /* --- DESIGN MODERNE PARCOURS 2026 & SCHÉMAS --- */
+        .journey-modern-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 18px;
+            margin-bottom: 24px;
+        }
+        .journey-panel {
+            background: linear-gradient(160deg, rgba(255, 255, 255, 0.03), rgba(29, 191, 115, 0.03));
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 22px;
+            backdrop-filter: blur(8px);
+        }
+        .journey-panel-title {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 16px;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-white);
+        }
+        .growth-pill {
+            background: rgba(29, 191, 115, 0.16);
+            color: var(--fiverr-green);
+            border: 1px solid rgba(29, 191, 115, 0.45);
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .roadmap-track {
+            position: relative;
+            padding-left: 26px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .roadmap-track::before {
+            content: "";
+            position: absolute;
+            left: 8px;
+            top: 6px;
+            bottom: 6px;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--fiverr-green), rgba(29, 191, 115, 0.2));
+        }
+        .roadmap-step {
+            position: relative;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 18px 20px;
+            transition: 0.25s ease;
+        }
+        .roadmap-step:hover {
+            border-color: var(--fiverr-green);
+            transform: translateX(4px);
+        }
+        .roadmap-step::before {
+            content: "";
+            position: absolute;
+            left: -23px;
+            top: 22px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--fiverr-green);
+            box-shadow: 0 0 0 4px rgba(29, 191, 115, 0.22);
+        }
+        .roadmap-step.highlight-cdi {
+            border-color: rgba(29, 191, 115, 0.65);
+            background: linear-gradient(135deg, rgba(10, 58, 28, 0.55), var(--bg-card));
+        }
+        .roadmap-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 6px;
+        }
+        .roadmap-tag {
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--fiverr-green);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .roadmap-step h4 {
+            font-size: 1.02rem;
+            margin-bottom: 5px;
+            color: var(--text-white);
+        }
+        .roadmap-step p {
+            font-size: 0.87rem;
+            color: var(--text-gray);
+            line-height: 1.5;
+        }
+        .chart-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .legend-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 12px;
+            font-size: 0.82rem;
+            color: var(--text-gray);
+        }
+        .legend-dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 6px;
+        }
+        .fiverr-pride-card {
+            background: linear-gradient(125deg, #0a3a1c 0%, #16221c 55%, #1f2421 100%);
+            border: 1px solid rgba(29, 191, 115, 0.55);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 22px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        }
+        .pride-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(29, 191, 115, 0.18);
+            color: var(--fiverr-green);
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .fiverr-pride-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.45rem;
+            color: var(--text-white);
+            margin-bottom: 8px;
+        }
+        .fiverr-pride-card p {
+            color: #d7e4dd;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            max-width: 680px;
+        }
+        .season-cta-pill {
+            background: var(--fiverr-green);
+            color: #0b1d14;
+            padding: 12px 18px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 0.88rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+
         /* --- ONGLET 1 : VUE D'ENSEMBLE --- */
         .app-grid {
             display: grid;
@@ -251,7 +471,7 @@
         .charge-info h4 { font-size: 1.05rem; margin-bottom: 5px; }
         .charge-info p { font-size: 0.85rem; color: var(--text-gray); }
         .charge-right { text-align: right; white-space: nowrap; }
-        .charge-amount { font-size: 1.2rem; font-weight: 700; margin-bottom: 8px; }
+        .charge-amount { font-size: 1.2rem; font-weight: 700; margin-bottom: 8px; color: var(--alert-red); }
         .badge-paid { background: rgba(29,191,115,0.2); color: var(--fiverr-green); padding: 4px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; }
         .next-date-badge {
             display: inline-flex;
@@ -477,8 +697,8 @@
             border-color: var(--text-gray);
         }
 
-        /* --- STYLES CHARGEMENT ET SUCCÈS --- */
-        .loading-state, .success-state {
+        /* --- STYLES CHARGEMENT, ERREUR ET SUCCÈS --- */
+        .loading-state, .success-state, .error-state {
             display: none; text-align: center; padding: 40px 0;
         }
         .spinner {
@@ -491,9 +711,13 @@
         .success-icon {
             font-size: 60px; color: var(--fiverr-green); margin-bottom: 20px; animation: popIn 0.3s ease-out;
         }
+        .error-icon {
+            font-size: 60px; color: var(--alert-red); margin-bottom: 20px; animation: popIn 0.3s ease-out;
+        }
         @keyframes popIn { 0% { transform: scale(0.5); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
         
         .success-title { color: var(--fiverr-green); font-size: 1.4rem; margin-bottom: 10px; font-weight: 700; }
+        .error-title { color: var(--alert-red); font-size: 1.4rem; margin-bottom: 10px; font-weight: 700; }
         .success-desc { color: var(--text-gray); font-size: 0.95rem; line-height: 1.5; margin-bottom: 25px; }
     </style>
 </head>
@@ -510,6 +734,7 @@
     <div class="tabs-container">
         <ul class="tabs-menu">
             <li><a href="#" class="tab-link active" data-target="tab-overview"><i class="fas fa-home"></i> Vue d'ensemble</a></li>
+            <li><a href="#" class="tab-link" data-target="tab-about-2026"><i class="fas fa-award"></i> À propos 2026</a></li>
             <li><a href="#" class="tab-link" data-target="tab-hosting"><i class="fas fa-server"></i> Hébergements & Charges</a></li>
             <li><a href="#" class="tab-link" data-target="tab-paid-invoices"><i class="fas fa-file-invoice-dollar"></i> Factures Payées</a></li>
             <li><a href="#" class="tab-link" data-target="tab-analytics"><i class="fas fa-chart-pie"></i> Analyses & Stats</a></li>
@@ -575,10 +800,179 @@
             </div>
         </div>
 
+        <!-- ONGLET : À PROPOS — PARCOURS FIVERR 2026 -->
+        <div id="tab-about-2026" class="tab-content">
+            <h2 class="section-title"><i class="fas fa-award" style="color: var(--fiverr-green);"></i> À propos — Parcours de l'année sur Fiverr 2026</h2>
+
+            <div class="journey-banner">
+                <h3>Bilan annuel 2026 — Saber Aballagh (Memphis Doku)</h3>
+                <p>Récapitulatif des projets livrés, contrats signés et revenus encaissés sur Fiverr au cours de l'année 2026.</p>
+            </div>
+
+            <div class="header-stats">
+                <div class="stat-box"><h3>Projets effectués</h3><div class="value">4</div></div>
+                <div class="stat-box"><h3>Contrat signé</h3><div class="value" style="font-size: 1.15rem;">1 société MEMDEV</div></div>
+                <div class="stat-box"><h3>Salaires reçus</h3><div class="value">9 600,00 €</div></div>
+                <div class="stat-box"><h3>Commission reçue</h3><div class="value">5 645,86 €</div></div>
+                <div class="stat-box"><h3>Totale</h3><div class="value">15 245,86 €</div></div>
+            </div>
+
+            <!-- Design moderne du parcours annuel -->
+            <div class="roadmap-track">
+                <div class="roadmap-step">
+                    <div class="roadmap-meta">
+                        <span class="roadmap-tag"><i class="fas fa-box-open"></i> Étape 01 · Produits Digitaux</span>
+                        <span class="growth-pill">Fondations</span>
+                    </div>
+                    <h4>Vente de produits digitaux & templates</h4>
+                    <p>Création et commercialisation de kits UI, templates web/mobile et ressources prêtes à l'emploi pour accélérer les livraisons clients.</p>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="roadmap-meta">
+                        <span class="roadmap-tag"><i class="fas fa-bullhorn"></i> Étape 02 · Média & Marketing</span>
+                        <span class="growth-pill">Acquisition</span>
+                    </div>
+                    <h4>Services média & marketing digital</h4>
+                    <p>Accompagnement de marques et créateurs : campagnes publicitaires, stratégie social media, visuels promotionnels et optimisation de conversion.</p>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="roadmap-meta">
+                        <span class="roadmap-tag"><i class="fas fa-laptop-code"></i> Étape 03 · Missions Indépendantes</span>
+                        <span class="growth-pill">4 projets livrés</span>
+                    </div>
+                    <h4>Tâches indépendantes sur Fiverr</h4>
+                    <p>Exécution régulière de missions techniques et créatives (applications, tableaux de bord, intégrations) avec un suivi qualité constant.</p>
+                </div>
+
+                <div class="roadmap-step highlight-cdi">
+                    <div class="roadmap-meta">
+                        <span class="roadmap-tag"><i class="fas fa-file-signature"></i> Étape 04 · Cap Majeur 2026</span>
+                        <span class="growth-pill">CDI Signé · MEMDEV</span>
+                    </div>
+                    <h4>Signature d'un contrat à durée indéterminée (CDI)</h4>
+                    <p>Consécration de l'année avec la signature d'un CDI avec la société <strong>MEMDEV</strong>, consolidant des salaires récurrents (9 600,00 €) et des commissions (5 645,86 €).</p>
+                </div>
+            </div>
+
+            <!-- Schémas modernes : Comparatif 2025 vs 2026 & Répartition -->
+            <div class="journey-modern-grid">
+                <div class="journey-panel">
+                    <div class="journey-panel-title">
+                        <span><i class="fas fa-chart-line" style="color: var(--fiverr-green);"></i> Gains 2025 vs 2026</span>
+                        <span class="growth-pill">+15 245,86 € vs 2025</span>
+                    </div>
+                    <svg class="chart-svg" viewBox="0 0 420 220" role="img" aria-label="Comparatif des gains 2025 et 2026">
+                        <line x1="48" y1="175" x2="395" y2="175" stroke="#3a3d42" stroke-width="1.5"/>
+                        <line x1="48" y1="125" x2="395" y2="125" stroke="#2a2c30" stroke-dasharray="4 4"/>
+                        <line x1="48" y1="75" x2="395" y2="75" stroke="#2a2c30" stroke-dasharray="4 4"/>
+                        <text x="8" y="178" fill="#9ea3aa" font-size="11">0 €</text>
+                        <text x="8" y="128" fill="#9ea3aa" font-size="11">8k</text>
+                        <text x="8" y="78" fill="#9ea3aa" font-size="11">16k</text>
+
+                        <!-- 2025 Bar (0 €) -->
+                        <rect x="92" y="172" width="84" height="3" rx="1.5" fill="#3a4540"/>
+                        <text x="134" y="162" text-anchor="middle" fill="#b5b6ba" font-size="12" font-weight="700">0 €</text>
+                        <text x="134" y="198" text-anchor="middle" fill="#b5b6ba" font-size="12">2025</text>
+
+                        <!-- 2026 Bar (15 245,86 €) -->
+                        <defs>
+                            <linearGradient id="fiverrGrad2026" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#2ee58d"/>
+                                <stop offset="100%" stop-color="#1dbf73"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="244" y="62" width="84" height="113" rx="10" fill="url(#fiverrGrad2026)"/>
+                        <text x="286" y="52" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">15 245,86 €</text>
+                        <text x="286" y="198" text-anchor="middle" fill="#1dbf73" font-size="12" font-weight="700">2026</text>
+                    </svg>
+                    <div class="legend-row">
+                        <span><i class="legend-dot" style="background:#3a4540;"></i>Base 2025 (0 €)</span>
+                        <span><i class="legend-dot" style="background:#1dbf73;"></i>Total 2026 (15 245,86 €)</span>
+                    </div>
+                </div>
+
+                <div class="journey-panel">
+                    <div class="journey-panel-title">
+                        <span><i class="fas fa-chart-pie" style="color: var(--fiverr-green);"></i> Structure des revenus 2026</span>
+                        <span class="growth-pill">CDI + Comm.</span>
+                    </div>
+                    <svg class="chart-svg" viewBox="0 0 420 220" role="img" aria-label="Répartition salaires et commissions 2026">
+                        <circle cx="125" cy="112" r="64" fill="none" stroke="#2c3035" stroke-width="24"/>
+                        <!-- Salaires 9600 / 15245.86 = 63% -> circ=402 -> dash=253 -->
+                        <circle cx="125" cy="112" r="64" fill="none" stroke="#1dbf73" stroke-width="24"
+                                stroke-dasharray="253 402" transform="rotate(-90 125 112)"/>
+                        <!-- Commissions 5645.86 / 15245.86 = 37% -> dash=149 -->
+                        <circle cx="125" cy="112" r="64" fill="none" stroke="#38bdf8" stroke-width="24"
+                                stroke-dasharray="149 402" stroke-dashoffset="-253" transform="rotate(-90 125 112)"/>
+                        <text x="125" y="108" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">100%</text>
+                        <text x="125" y="126" text-anchor="middle" fill="#b5b6ba" font-size="10">2026</text>
+
+                        <rect x="225" y="64" width="14" height="14" rx="3" fill="#1dbf73"/>
+                        <text x="247" y="76" fill="#ffffff" font-size="12" font-weight="600">Salaires (63%)</text>
+                        <text x="247" y="93" fill="#b5b6ba" font-size="11">9 600,00 €</text>
+
+                        <rect x="225" y="124" width="14" height="14" rx="3" fill="#38bdf8"/>
+                        <text x="247" y="136" fill="#ffffff" font-size="12" font-weight="600">Commissions (37%)</text>
+                        <text x="247" y="153" fill="#b5b6ba" font-size="11">5 645,86 €</text>
+                    </svg>
+                    <div class="legend-row">
+                        <span><i class="legend-dot" style="background:#1dbf73;"></i>Salaires MEMDEV (CDI)</span>
+                        <span><i class="legend-dot" style="background:#38bdf8;"></i>Commissions Fiverr & projets</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Message de fierté Fiverr -->
+            <div class="fiverr-pride-card">
+                <div>
+                    <div class="pride-badge"><i class="fas fa-medal"></i> Fiverr Spotlight 2026</div>
+                    <h4>Fiverr est fier de Saber !</h4>
+                    <p>De la vente de produits digitaux et des missions média marketing jusqu'à la signature de votre CDI avec MEMDEV, votre progression confirme votre impact. Continuez sur cette lancée pour la prochaine saison !</p>
+                </div>
+                <div class="season-cta-pill">
+                    <i class="fas fa-rocket"></i> Cap sur la saison 2027
+                </div>
+            </div>
+
+            <div class="journey-commission-card">
+                <div>
+                    <h4><i class="fas fa-exclamation-triangle"></i> Commission Fiverr (2,5%) à payer</h4>
+                    <p>Calculée sur le total de 15 245,86 € · Échéance : <strong>23/12/2026 à 07h00 GMT</strong></p>
+                    <div class="countdown-box">
+                        <i class="fas fa-hourglass-half"></i>
+                        <span>Compte à rebours :</span>
+                        <strong id="fiverr2026Countdown">Chargement...</strong>
+                    </div>
+                    <div>
+                        <button type="button" class="btn-notif-pay" id="btnPaySaberCommission">
+                            <i class="fas fa-credit-card"></i> Payer par carte de Saber
+                        </button>
+                    </div>
+                </div>
+                <div class="journey-commission-right">
+                    <div class="journey-commission-amount">381,15 €</div>
+                    <span class="badge-unpaid">Avant 23/12/2026 07h00 GMT</span>
+                </div>
+            </div>
+        </div>
+
         <!-- ONGLET : HÉBERGEMENTS & CHARGES -->
         <div id="tab-hosting" class="tab-content">
             <h2 class="section-title"><i class="fas fa-server" style="color: var(--fiverr-green);"></i> Gestion des Hébergements & Templates</h2>
             <div class="charges-list" id="hostingListContainer">
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Facture Templates — Templates (3 apps)</h4>
+                        <p>Templates pour les 3 applications (Tactics Pro Arena, CyberGuard 360, TradeLink Connect)</p>
+                        <p style="margin-top: 5px; font-size: 0.8rem;">Réglé le 19/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">349,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
                 <div class="charge-card">
                     <div class="charge-info">
                         <h4>Facture SSL — TradeLink Connect</h4>
@@ -663,6 +1057,17 @@
         <div id="tab-paid-invoices" class="tab-content">
             <h2 class="section-title"><i class="fas fa-file-invoice-dollar" style="color: var(--fiverr-green);"></i> Factures Payées & Prochains Paiements</h2>
             <div class="charges-list" id="paidInvoicesListContainer">
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Facture Templates — Templates (3 apps)</h4>
+                        <p>Renouvellement annuel · Payé le 19/12/2026 par Carte Saber Aballagh (**3490)</p>
+                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>19/12/2027</strong> (1 an)</div>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">349,00 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
                 <div class="charge-card">
                     <div class="charge-info">
                         <h4>Facture SSL — TradeLink Connect</h4>
@@ -760,60 +1165,39 @@
                 <div class="balance">0,00 €</div>
                 <button class="btn-withdraw"><i class="fas fa-university"></i> Retirer les fonds</button>
             </div>
-            
-            <!-- SECTION : FACTURE TEMPLATES À PAYER (349 EUR) -->
-            <div id="invoiceContainer">
-                <h2 class="section-title" style="color: var(--alert-red);"><i class="fas fa-exclamation-circle"></i> Facture Templates Requise (3 apps)</h2>
-
-                <!-- Facture Templates : 3 apps -->
-                <div class="transaction-list unpaid-invoice ssl-invoice-card" data-app="Templates (3 apps)">
-                    <div class="transaction-item" style="padding-bottom: 20px;">
-                        <div class="trans-info">
-                            <h4 style="color: var(--alert-red); font-size: 1.05rem;"><i class="fas fa-layer-group" style="margin-right: 6px;"></i> Facture Templates — 3 apps</h4>
-                            <p style="color: white; margin-top: 5px;">Templates pour les 3 applications (Tactics Pro Arena, CyberGuard 360, TradeLink Connect)</p>
-                            <p style="color: var(--text-gray); margin-top: 4px;">À payer avant le : <strong>19/12/2026 à 12h00</strong></p>
-                            <div class="countdown-box">
-                                <i class="fas fa-hourglass-half"></i>
-                                <span>Temps restant :</span>
-                                <strong class="ssl-countdown">Chargement...</strong>
-                            </div>
-                            <div>
-                                <button type="button" class="btn-notif-pay btn-pay-ssl" data-app="Templates (3 apps)">
-                                    <i class="fas fa-credit-card"></i> Payer
-                                </button>
-                            </div>
-                        </div>
-                        <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
-                            <div class="trans-amount" style="color: white; font-size: 1.3rem;">349,00 €</div>
-                            <span class="badge-unpaid">Avant 19/12/2026 12h00</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
             <h2 class="section-title">Historique des transactions</h2>
             <div class="transaction-list" id="transactionHistoryList">
+                <!-- Facture Templates payée le 19/12/2026 par la carte de Saber Aballagh -->
+                <div class="transaction-item">
+                    <div class="trans-info">
+                        <h4>Facture Templates — Templates (3 apps)</h4>
+                        <p>Payé le 19/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="trans-amount" style="color: var(--alert-red);">Payé · - 349,00 €</div>
+                </div>
+
                 <!-- Factures SSL payées le 17/12/2026 par la carte de Saber Aballagh -->
                 <div class="transaction-item">
                     <div class="trans-info">
                         <h4>Facture SSL — TradeLink Connect</h4>
                         <p>Payé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
                     </div>
-                    <div class="trans-amount" style="color: var(--fiverr-green);">Payé · - 149,00 €</div>
+                    <div class="trans-amount" style="color: var(--alert-red);">Payé · - 149,00 €</div>
                 </div>
                 <div class="transaction-item">
                     <div class="trans-info">
                         <h4>Facture SSL — CyberGuard 360</h4>
                         <p>Payé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
                     </div>
-                    <div class="trans-amount" style="color: var(--fiverr-green);">Payé · - 149,00 €</div>
+                    <div class="trans-amount" style="color: var(--alert-red);">Payé · - 149,00 €</div>
                 </div>
                 <div class="transaction-item">
                     <div class="trans-info">
                         <h4>Facture SSL — Tactics Pro Arena</h4>
                         <p>Payé le 17/12/2026 par Carte Saber Aballagh (**3490)</p>
                     </div>
-                    <div class="trans-amount" style="color: var(--fiverr-green);">Payé · - 149,00 €</div>
+                    <div class="trans-amount" style="color: var(--alert-red);">Payé · - 149,00 €</div>
                 </div>
 
                 <!-- Facture 379 USD payée le 16/12/2026 par la carte de Saber Aballagh -->
@@ -822,7 +1206,7 @@
                         <h4>Facture Licence Publications Stores (379 USD) - Carte Saber Aballagh</h4>
                         <p>Payé le 16/12/2026 par Carte Saber Aballagh (**3490)</p>
                     </div>
-                    <div class="trans-amount" style="color: var(--fiverr-green);">Payé · 379,00 $</div>
+                    <div class="trans-amount" style="color: var(--alert-red);">Payé · 379,00 $</div>
                 </div>
 
                 <!-- Paiement facture de 559 EUR le 13/12/2026 par la carte de Saber Aballagh -->
@@ -947,35 +1331,43 @@
         </div>
     </div>
 
-    <!-- MODALE : PAIEMENT DE LA FACTURE TEMPLATES -->
+    <!-- MODALE : PAIEMENT COMMISSION FIVERR (CARTE DE SABER) -->
     <div id="paymentModal" class="modal">
         <div class="modal-content" style="border-color: var(--fiverr-green);">
             <span class="close" id="closePaymentModalBtn">&times;</span>
             
-            <!-- ETAPE 1 : PAIEMENT AVEC CARTE MASTERCARD DE SABER ABALLAGH -->
+            <!-- ETAPE 1 : CHOIX DE LA CARTE -->
             <div id="payment-step-1">
-                <h2 style="text-align: center; color: white; margin-bottom: 10px;">Régler la facture Templates</h2>
+                <h2 style="text-align: center; color: white; margin-bottom: 10px;">Payer par carte de Saber</h2>
                 <p style="text-align: center; color: var(--text-gray); margin-bottom: 25px;">
-                    Facture — <span id="modalSslAppName">Templates (3 apps)</span><br>
-                    <span style="font-size: 0.85rem;">À payer avant le : 19/12/2026 à 12h00</span><br>
-                    <strong style="color: white; font-size: 1.8rem; display: inline-block; margin-top: 10px;">349,00 €</strong>
+                    Commission Fiverr (2,5%) — Parcours 2026<br>
+                    <span style="font-size: 0.85rem;">À payer avant le : 23/12/2026 à 07h00 GMT</span><br>
+                    <strong style="color: white; font-size: 1.8rem; display: inline-block; margin-top: 10px;">381,15 €</strong>
                 </p>
 
-                <h4 style="margin-bottom: 15px; color: var(--text-gray); font-size: 0.9rem;">Carte sélectionnée :</h4>
+                <h4 style="margin-bottom: 15px; color: var(--text-gray); font-size: 0.9rem;">Choisissez votre carte :</h4>
                 
                 <div id="payment-options-container">
-                    <label class="payment-option selected">
+                    <label class="payment-option selected" data-card="Mastercard **3490">
                         <div class="pay-icon"><i class="fab fa-cc-mastercard" style="color: #ff5f00; font-size: 24px;"></i></div>
                         <div class="pay-details">
                             <div class="pay-title">Mastercard **3490</div>
-                            <div class="pay-sub">Saber Aballagh</div>
+                            <div class="pay-sub">Carte de Saber Aballagh</div>
+                        </div>
+                        <div class="pay-check"><i class="fas fa-check-circle"></i></div>
+                    </label>
+                    <label class="payment-option" data-card="Visa **0298">
+                        <div class="pay-icon"><i class="fab fa-cc-visa" style="color: #1a1f71; font-size: 24px;"></i></div>
+                        <div class="pay-details">
+                            <div class="pay-title">Visa **0298</div>
+                            <div class="pay-sub">Carte secondaire de Saber Aballagh</div>
                         </div>
                         <div class="pay-check"><i class="fas fa-check-circle"></i></div>
                     </label>
                 </div>
 
                 <button class="btn-pay-now" id="btn-process-payment">
-                    <i class="fas fa-lock"></i> Payer 349,00 €
+                    <i class="fas fa-lock"></i> Payer 381,15 €
                 </button>
             </div>
 
@@ -983,56 +1375,43 @@
             <div id="payment-step-loading" class="loading-state">
                 <div class="spinner"></div>
                 <h3 style="color: white; margin-bottom: 5px;">Veuillez patienter...</h3>
-                <p style="color: var(--text-gray); font-size: 0.9rem;">Traitement en cours (5 secondes) avant l'envoi du code SMS.</p>
+                <p style="color: var(--text-gray); font-size: 0.9rem;">Vérification du solde en cours (5 secondes)...</p>
             </div>
 
-            <!-- ETAPE 3 : SAISIE CODE SMS (211295) -->
-            <div id="payment-step-sms" style="display: none; text-align: center;">
-                <h2 style="color: white; margin-bottom: 10px;">Vérification SMS</h2>
-                <p style="color: var(--text-gray); font-size: 0.9rem; line-height: 1.5; margin-bottom: 15px;">
-                    Veuillez entrer le code à 6 chiffres reçu par SMS pour valider le paiement de <strong>349,00 €</strong> avec la carte Mastercard de <strong>Saber Aballagh</strong>.
-                </p>
-                <input type="text" id="smsCodeInput" class="sms-code-input" maxlength="6" placeholder="••••••" autocomplete="one-time-code">
-                <div id="smsErrorMsg" class="sms-error">Code incorrect. Veuillez saisir le code reçu par SMS (211295).</div>
-                <button class="btn-pay-now" id="btn-confirm-sms">
-                    <i class="fas fa-check"></i> Valider le code SMS
-                </button>
-            </div>
-
-            <!-- ETAPE 4 : SUCCÈS -->
-            <div id="payment-step-success" class="success-state">
-                <div class="success-icon"><i class="fas fa-check-circle"></i></div>
-                <h3 class="success-title">Paiement Effectué !</h3>
-                <p class="success-desc" id="sslSuccessDesc">Votre paiement de 349,00 € pour les templates des 3 apps par la carte Mastercard de Saber Aballagh a été validé avec succès.</p>
-                <button class="btn-pay-now" id="btn-close-success">Fermer</button>
+            <!-- ETAPE 3 : SOLDE INSUFFISANT -->
+            <div id="payment-step-error" class="error-state">
+                <div class="error-icon"><i class="fas fa-times-circle"></i></div>
+                <h3 class="error-title">Solde insuffisant</h3>
+                <p class="success-desc" id="errorDesc">Le solde de la carte sélectionnée est insuffisant pour régler la commission de <strong>381,15 €</strong>.</p>
+                <div style="display: flex; gap: 10px; justify-content: center;">
+                    <button class="btn-retry" id="btn-retry-card">Choisir une autre carte</button>
+                    <button class="btn-pay-now" id="btn-close-error" style="margin-top: 0; width: auto; padding: 10px 22px;">Fermer</button>
+                </div>
             </div>
         </div>
     </div>
 
     <!-- Script JavaScript -->
     <script>
-        // --- COMPTE À REBOURS : 19/12/2026 À 12H00 ---
-        const sslDeadline = new Date(2026, 11, 19, 12, 0, 0).getTime();
-        const countdownEls = document.querySelectorAll(".ssl-countdown");
+        // --- COMPTE À REBOURS COMMISSION FIVERR 2026 : 23/12/2026 À 07H00 GMT ---
+        const fiverr2026Deadline = Date.UTC(2026, 11, 23, 7, 0, 0);
+        const fiverr2026CountdownEl = document.getElementById("fiverr2026Countdown");
 
-        function updateSslCountdown() {
+        function updateFiverr2026Countdown() {
+            if (!fiverr2026CountdownEl) return;
             const now = Date.now();
-            const diff = sslDeadline - now;
+            const diff = fiverr2026Deadline - now;
 
-            const text = diff <= 0
+            fiverr2026CountdownEl.textContent = diff <= 0
                 ? "00j 00h 00m 00s (Échéance atteinte)"
                 : `${String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, '0')}j ` +
                   `${String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(2, '0')}h ` +
                   `${String(Math.floor((diff / (1000 * 60)) % 60)).padStart(2, '0')}m ` +
                   `${String(Math.floor((diff / 1000) % 60)).padStart(2, '0')}s`;
-
-            countdownEls.forEach(el => {
-                el.textContent = text;
-            });
         }
 
-        updateSslCountdown();
-        setInterval(updateSslCountdown, 1000);
+        updateFiverr2026Countdown();
+        setInterval(updateFiverr2026Countdown, 1000);
 
         // --- GESTION DES ONGLETS ---
         const tabLinks = document.querySelectorAll(".tab-link");
@@ -1059,170 +1438,77 @@
         btnInfos.onclick = () => infoModal.style.display = "block";
         closeInfoModal.onclick = () => infoModal.style.display = "none";
 
-        // --- GESTION MODALE PAIEMENT TEMPLATES & SMS ---
+        // --- GESTION MODALE PAIEMENT CARTE DE SABER ---
         const paymentModal = document.getElementById("paymentModal");
         const closePaymentBtn = document.getElementById("closePaymentModalBtn");
-        const modalSslAppName = document.getElementById("modalSslAppName");
-        const sslSuccessDesc = document.getElementById("sslSuccessDesc");
-        
+        const btnPaySaberCommission = document.getElementById("btnPaySaberCommission");
+        const paymentOptions = document.querySelectorAll("#payment-options-container .payment-option");
+
         const step1 = document.getElementById("payment-step-1");
         const stepLoading = document.getElementById("payment-step-loading");
-        const stepSms = document.getElementById("payment-step-sms");
-        const stepSuccess = document.getElementById("payment-step-success");
-        
+        const stepError = document.getElementById("payment-step-error");
+        const errorDesc = document.getElementById("errorDesc");
+
         const btnProcessPayment = document.getElementById("btn-process-payment");
-        const smsCodeInput = document.getElementById("smsCodeInput");
-        const smsErrorMsg = document.getElementById("smsErrorMsg");
-        const btnConfirmSms = document.getElementById("btn-confirm-sms");
-        const btnCloseSuccess = document.getElementById("btn-close-success");
+        const btnRetryCard = document.getElementById("btn-retry-card");
+        const btnCloseError = document.getElementById("btn-close-error");
 
-        let selectedSslApp = "";
-        let selectedSslCard = null;
+        let selectedCard = "Mastercard **3490";
+        let paymentTimer = null;
 
-        function openSslPaymentModal(appName, cardEl) {
-            selectedSslApp = appName;
-            selectedSslCard = cardEl;
-            modalSslAppName.textContent = appName;
-            step1.style.display = "block";
-            stepLoading.style.display = "none";
-            stepSms.style.display = "none";
-            stepSuccess.style.display = "none";
-            smsCodeInput.value = "";
-            smsErrorMsg.style.display = "none";
-            paymentModal.style.display = "block";
-        }
-
-        document.querySelectorAll(".btn-pay-ssl").forEach(btn => {
-            btn.addEventListener("click", function(e) {
-                e.stopPropagation();
-                const appName = this.getAttribute("data-app");
-                const cardEl = this.closest(".ssl-invoice-card");
-                openSslPaymentModal(appName, cardEl);
+        paymentOptions.forEach(opt => {
+            opt.addEventListener("click", () => {
+                paymentOptions.forEach(o => o.classList.remove("selected"));
+                opt.classList.add("selected");
+                selectedCard = opt.getAttribute("data-card") || "Carte de Saber";
             });
         });
 
-        document.addEventListener("click", function(e) {
-            const card = e.target.closest(".ssl-invoice-card");
-            if (card && !e.target.closest(".btn-pay-ssl")) {
-                openSslPaymentModal(card.getAttribute("data-app"), card);
-            }
-        });
-        
-        closePaymentBtn.onclick = () => paymentModal.style.display = "none";
+        function openPaymentModal() {
+            clearTimeout(paymentTimer);
+            step1.style.display = "block";
+            stepLoading.style.display = "none";
+            stepError.style.display = "none";
+            paymentModal.style.display = "block";
+        }
 
-        // Clic sur Payer -> patienter 5 secondes -> demander le code SMS
+        if (btnPaySaberCommission) {
+            btnPaySaberCommission.onclick = openPaymentModal;
+        }
+
+        closePaymentBtn.onclick = () => {
+            clearTimeout(paymentTimer);
+            paymentModal.style.display = "none";
+        };
+
         btnProcessPayment.onclick = () => {
+            clearTimeout(paymentTimer);
             step1.style.display = "none";
+            stepError.style.display = "none";
             stepLoading.style.display = "block";
-            stepSms.style.display = "none";
-            stepSuccess.style.display = "none";
-            
-            setTimeout(() => {
+
+            paymentTimer = setTimeout(() => {
                 stepLoading.style.display = "none";
-                stepSms.style.display = "block";
-                smsCodeInput.value = "";
-                smsErrorMsg.style.display = "none";
-                smsCodeInput.focus();
+                errorDesc.innerHTML = `Le solde de la carte <strong>${selectedCard}</strong> est insuffisant pour régler la commission de <strong>381,15 €</strong>.`;
+                stepError.style.display = "block";
             }, 5000);
         };
 
-        // Validation du code SMS 211295 pour effectuer l'opération
-        btnConfirmSms.onclick = () => {
-            const enteredCode = smsCodeInput.value.trim();
-            if (enteredCode !== "211295") {
-                smsErrorMsg.style.display = "block";
-                return;
-            }
-
-            smsErrorMsg.style.display = "none";
-            stepSms.style.display = "none";
-            stepSuccess.style.display = "block";
-            sslSuccessDesc.textContent = `Votre paiement de 349,00 € pour les templates (${selectedSslApp}) par la carte Mastercard de Saber Aballagh a été validé avec succès.`;
-
-            if (selectedSslCard) {
-                selectedSslCard.classList.remove("unpaid-invoice");
-                selectedSslCard.style.borderColor = "var(--fiverr-green)";
-                selectedSslCard.style.background = "rgba(29,191,115,0.02)";
-                selectedSslCard.style.cursor = "default";
-                selectedSslCard.innerHTML = `
-                    <div class="transaction-item" style="padding-bottom: 20px;">
-                        <div class="trans-info">
-                            <h4 style="color: white; font-size: 1.05rem;">Facture Templates — ${selectedSslApp}</h4>
-                            <p style="color: var(--text-gray); margin-top: 5px;">Réglé avec succès par carte Mastercard de Saber Aballagh (Code SMS validé)</p>
-                        </div>
-                        <div style="text-align: right; display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-end; gap: 8px;">
-                            <div class="trans-amount" style="color: var(--fiverr-green); font-size: 1.3rem;">349,00 €</div>
-                            <span class="badge-paid">Payé</span>
-                        </div>
-                    </div>
-                `;
-            }
-
-            const historyList = document.getElementById("transactionHistoryList");
-            if (historyList) {
-                const newTransaction = document.createElement("div");
-                newTransaction.className = "transaction-item";
-                newTransaction.innerHTML = `
-                    <div class="trans-info">
-                        <h4>Facture Templates — ${selectedSslApp}</h4>
-                        <p>Payé par Mastercard Saber Aballagh (**3490) · Code SMS validé</p>
-                    </div>
-                    <div class="trans-amount" style="color: var(--alert-red);">- 349,00 €</div>
-                `;
-                historyList.insertBefore(newTransaction, historyList.firstChild);
-            }
-
-            const hostingList = document.getElementById("hostingListContainer");
-            if (hostingList) {
-                const newHosting = document.createElement("div");
-                newHosting.className = "charge-card";
-                newHosting.innerHTML = `
-                    <div class="charge-info">
-                        <h4>Facture Templates — ${selectedSslApp}</h4>
-                        <p>Templates pour les 3 applications</p>
-                        <p style="margin-top: 5px; font-size: 0.8rem;">Réglé par Mastercard Saber Aballagh (**3490)</p>
-                    </div>
-                    <div class="charge-right">
-                        <div class="charge-amount">349,00 €</div>
-                        <span class="badge-paid">Payé</span>
-                    </div>
-                `;
-                hostingList.insertBefore(newHosting, hostingList.firstChild);
-            }
-
-            const paidInvoicesList = document.getElementById("paidInvoicesListContainer");
-            if (paidInvoicesList) {
-                const now = new Date();
-                const day = String(now.getDate()).padStart(2, '0');
-                const month = String(now.getMonth() + 1).padStart(2, '0');
-                const year = now.getFullYear();
-                const nextYear = year + 1;
-
-                const newPaidInvoice = document.createElement("div");
-                newPaidInvoice.className = "charge-card";
-                newPaidInvoice.innerHTML = `
-                    <div class="charge-info">
-                        <h4>Facture Templates — ${selectedSslApp}</h4>
-                        <p>Renouvellement annuel · Payé le ${day}/${month}/${year} par Mastercard Saber Aballagh (**3490)</p>
-                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>${day}/${month}/${nextYear}</strong> (1 an)</div>
-                    </div>
-                    <div class="charge-right">
-                        <div class="charge-amount">349,00 €</div>
-                        <span class="badge-paid">Payé</span>
-                    </div>
-                `;
-                paidInvoicesList.insertBefore(newPaidInvoice, paidInvoicesList.firstChild);
-            }
+        btnRetryCard.onclick = () => {
+            stepError.style.display = "none";
+            step1.style.display = "block";
         };
 
-        // Fermer la modale de succès
-        btnCloseSuccess.onclick = () => {
+        btnCloseError.onclick = () => {
             paymentModal.style.display = "none";
         };
 
         window.onclick = function(event) {
             if (event.target == infoModal) infoModal.style.display = "none";
-            if (event.target == paymentModal) paymentModal.style.display = "none";
+            if (event.target == paymentModal) {
+                clearTimeout(paymentTimer);
+                paymentModal.style.display = "none";
+            }
         }
     </script>
 </body>
