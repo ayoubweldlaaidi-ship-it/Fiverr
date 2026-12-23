@@ -935,33 +935,23 @@
                     <i class="fas fa-rocket"></i> Cap sur la saison 2027
                 </div>
             </div>
-
-            <div class="journey-commission-card">
-                <div>
-                    <h4><i class="fas fa-exclamation-triangle"></i> Commission Fiverr (2,5%) à payer</h4>
-                    <p>Calculée sur le total de 15 245,86 € · Échéance : <strong>23/12/2026 à 07h00 GMT</strong></p>
-                    <div class="countdown-box">
-                        <i class="fas fa-hourglass-half"></i>
-                        <span>Compte à rebours :</span>
-                        <strong id="fiverr2026Countdown">Chargement...</strong>
-                    </div>
-                    <div>
-                        <button type="button" class="btn-notif-pay" id="btnPaySaberCommission">
-                            <i class="fas fa-credit-card"></i> Payer par carte de Saber
-                        </button>
-                    </div>
-                </div>
-                <div class="journey-commission-right">
-                    <div class="journey-commission-amount">381,15 €</div>
-                    <span class="badge-unpaid">Avant 23/12/2026 07h00 GMT</span>
-                </div>
-            </div>
         </div>
 
         <!-- ONGLET : HÉBERGEMENTS & CHARGES -->
         <div id="tab-hosting" class="tab-content">
             <h2 class="section-title"><i class="fas fa-server" style="color: var(--fiverr-green);"></i> Gestion des Hébergements & Templates</h2>
             <div class="charges-list" id="hostingListContainer">
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Facture Commission Fiverr (2,5%) — Parcours 2026</h4>
+                        <p>Commission Fiverr calculée sur le total de 15 245,86 €</p>
+                        <p style="margin-top: 5px; font-size: 0.8rem;">Réglé le 22/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">381,15 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
                 <div class="charge-card">
                     <div class="charge-info">
                         <h4>Facture Templates — Templates (3 apps)</h4>
@@ -1057,6 +1047,17 @@
         <div id="tab-paid-invoices" class="tab-content">
             <h2 class="section-title"><i class="fas fa-file-invoice-dollar" style="color: var(--fiverr-green);"></i> Factures Payées & Prochains Paiements</h2>
             <div class="charges-list" id="paidInvoicesListContainer">
+                <div class="charge-card">
+                    <div class="charge-info">
+                        <h4>Facture Commission Fiverr (2,5%) — Parcours 2026</h4>
+                        <p>Commission Fiverr · Payé le 22/12/2026 par Carte Saber Aballagh (**3490)</p>
+                        <div class="next-date-badge"><i class="fas fa-calendar-alt"></i> Prochain paiement : <strong>22/12/2027</strong> (1 an)</div>
+                    </div>
+                    <div class="charge-right">
+                        <div class="charge-amount">381,15 €</div>
+                        <span class="badge-paid">Payé</span>
+                    </div>
+                </div>
                 <div class="charge-card">
                     <div class="charge-info">
                         <h4>Facture Templates — Templates (3 apps)</h4>
@@ -1168,6 +1169,15 @@
 
             <h2 class="section-title">Historique des transactions</h2>
             <div class="transaction-list" id="transactionHistoryList">
+                <!-- Facture Commission Fiverr (2,5%) payée le 22/12/2026 par la carte de Saber Aballagh -->
+                <div class="transaction-item">
+                    <div class="trans-info">
+                        <h4>Facture Commission Fiverr (2,5%) — Parcours 2026</h4>
+                        <p>Payé le 22/12/2026 par Carte Saber Aballagh (**3490)</p>
+                    </div>
+                    <div class="trans-amount" style="color: var(--alert-red);">Payé · - 381,15 €</div>
+                </div>
+
                 <!-- Facture Templates payée le 19/12/2026 par la carte de Saber Aballagh -->
                 <div class="transaction-item">
                     <div class="trans-info">
